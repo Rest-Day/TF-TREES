@@ -1,5 +1,5 @@
-#ifndef TFS__STATIC_PPUBLISHER.H
-#define TFS__STATIC_PPUBLISHER.H
+#ifndef TFS__STATIC_PPUBLISHER_H
+#define TFS__STATIC_PPUBLISHER_H
 
 #include <cstdlib>
 #include <rclcpp/rclcpp.hpp>
@@ -9,11 +9,11 @@
 class Baselinker : public rclcpp::Node
 {
     public:
-    Baselinker(char * argv[]);
+    Baselinker();
 
     private:
     std::shared_ptr<tf2_ros::StaticTransformBroadcaster> broadcast_;
-    void publish_static_tf(char * argv[]);
+    void publish_static_tf();
 };
 
 
