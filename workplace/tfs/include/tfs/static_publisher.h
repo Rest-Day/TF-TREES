@@ -12,7 +12,7 @@ class Baselinker : public rclcpp::Node
     Baselinker();
 
     private:
-    std::shared_ptr<tf2_ros::StaticTransformBroadcaster> broadcast_;
+    std::shared_ptr<tf2_ros::StaticTransformBroadcaster> broadcast_;//静态tf节点的消息
     void publish_static_tf();
 };
 

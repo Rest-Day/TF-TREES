@@ -11,6 +11,7 @@ Baselinker::Baselinker() : rclcpp::Node("publisher")
     timer_ = this->create_wall_timer(std::chrono::milliseconds(100), std::bind(&Baselinker::publish_tf, this));
 }
 
+//提取turtle话题中的位置信息
 void Baselinker::subturtle(const turtlesim::msg::Pose::SharedPtr msg)
 {
     x_ = msg->x;
@@ -26,6 +27,7 @@ void Baselinker::publish_tf()
     t.header.frame_id = "world";
     t.child_frame_id = "turtle1";
 
+    //位置和角度转换变成turtle的位置
     t.transform.translation.x = x_;
     t.transform.translation.y = y_;
     t.transform.translation.z = 0.0F;

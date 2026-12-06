@@ -10,13 +10,15 @@ void Baselinker::publish_static_tf()
 {
     geometry_msgs::msg::TransformStamped t;
     t.header.stamp = this->now();
-    t.header.frame_id = "base_link";
-    t.child_frame_id = "laser";
+    t.header.frame_id = "base_link";//父节点
+    t.child_frame_id = "laser";//子节点
 
+    //位置转换
     t.transform.translation.x = 0.35;
     t.transform.translation.y = 0;
     t.transform.translation.z = 0.18;
 
+    //角度转换
     tf2::Quaternion q;
     q.setRPY(0, 0.1745, 0);
     t.transform.rotation.x = q.x();
