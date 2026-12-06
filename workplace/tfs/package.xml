@@ -1,9 +1,10 @@
 <?xml version="1.0"?>
-<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd"
+            schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>tfs</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>TF tree homework: static broadcaster, turtlesim dynamic broadcaster, listener</description>
   <maintainer email="2123708405@qq.com">zhoushan</maintainer>
   <license>TODO: License declaration</license>
 
@@ -13,6 +14,7 @@
   <depend>tf2</depend>
   <depend>tf2_ros</depend>
   <depend>geometry_msgs</depend>
+  <depend>turtlesim</depend>
 
   <test_depend>ament_lint_auto</test_depend>
   <test_depend>ament_lint_common</test_depend>
